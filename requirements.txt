@@ -21,7 +21,7 @@ numba==0.50.1
 numpy==1.19.1
 pandas==1.0.5
 phply==1.2.5
-Pillow==7.2.0
+Pillow==12.1.1
 ply==3.11
 pyparsing==2.4.7
 python-dateutil==2.8.1
